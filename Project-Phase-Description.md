@@ -62,3 +62,25 @@ You will be required to submit the following:
 a link to the software project management used by your team (Redmine/Jira/etc.), and a PDF document outlining your 
 progress, including objectives and deliverables with team critique of any drawbacks and issues encountered along 
 with any mitigation plans. Don't forget to include test strategies and product documentation drafts.
+
+- Elaboration: Phase II report (also final report here). Similar to Phase I, it would be an update of the second phase.
+- Project Presentation: submit your presentation slides, any materials (videos or links to demos) that you may have actually presented.
+- Project Final Technical Report: Each group is to submit a final technical report communicating the details of their project work.
+The format of the final report should be using the same format as per previous assignments. There is no page limit, but try to be brief and avoid redundancy.
+
+The following is the recommended list of sections for your report:
+1. Title, Authors list and their affiliations (Group number/emails) - You can optionally outline the contribution of each member in the group.
+2. An abstract paragraph summarizing the objectives, the key experiments, and the findings/results of your work/product.
+4. Keywords: find about 5 keywords describing your project. Use specific keywords such as: Emotion analysis...
+5. Acknowledgment section containing 2 things: 1) any list of people or source you want to acknowledge that you have received help or input from; and 2) briefly what each of the group members is acknowledged for doing what part in the project (e.g. acknowledge XY for doing tasks: A,B,C; and JD for doing tasks: E, F, G; etc.)
+6. "Introduction" - this section should include: problem statement, motivation, background, objectives/hypothesis, and report breakdown description. (1-2 pages)
+7. "Related Work" - this section summarizes your survey work related to previously existing products or research papers, resources, articles, that you used to prepare for your project. This could be looked at as a way to present the reader with an overview tutorial that he/she needs to know before understanding your methodology. (1-2 pages)
+8. "Approach" - describe your methodology starting with the assumptions, environment, setup, and leading to the algorithms for the prototype you have proposed and developed. Keep this section to 5 pages maximum and make use of adding an "Appendix" at the end for screen captures and additional illustrations if necessary. Focus here on your design. Always use proper UML for any diagrams.
+9. "Experimental setup or Demonstration" - After you have finished describing the steps needed to build the prototype and what the prototype components are, in this section you proceed to describe how to execute the prototype and what experiments (or runs, or tests) look like (Setup and interpretation of data that you collect). Describe the execution and what the prototype accomplishes under what parameters and assumptions. Show any results you may have and explain them. 2-5 pages maximum for this section.
+10. "Discussion" - so why did the prototype produce such behaviour/results; were there any changes as you moved from one phase to another? Did everything go according to plan? What went on behind the scenes? elaborate on the results and focus on verification and validation discussions. What do the tests/experiments/ results mean? (1-5 pages max)
+11. "Conclusion" - reflect back on your set objectives and your eventual findings/product; what connection do you make? What did you achieve, and what did you fail to achieve? And under what assumptions and limitations does your prototype work. What benefits does it have? (1-2 pages)
+12. "Future Work" - describe future work. Maybe the next iteration. If you plan to write a research paper briefly describe what its scientific merits and objectives are going to be and what venue might you be targeting. If you plan to develop the work into a commercial product, briefly describe your ambitions and brief market analysis. (0.5 - 1 pages)
+13. "References" - list of references USED In this report using proper IEEE format. Make sure you use proper and complete notation.
+14. "Appendix A - Group Work" - Discuss the details of how your group collaborated, describing all project management techniques and software version control and testing methods employed in this project. You can describe the tasks, or provide screenshots from your online repositories describing how they were setup and could be accessed. 
+15. Any other appendix you may need, including from part 8 ("Approach Details"). 
+16. Add a special Acknowledgment: in this section briefly acknowledge the use of any academic licenses (such as IBM or Azure, etc) that you may have used for this project. Optionally you may provide any comments on your experience with the specific platform (example: discuss positive and negative experiences with the platform - I will compile this section and submit it to the appropriate company for feedback).
