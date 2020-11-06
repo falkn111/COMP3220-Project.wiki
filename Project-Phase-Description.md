@@ -16,13 +16,14 @@ Project Phase 2: Elaboration iteration 1.
 Based on your phase plan in inception, proceed to the first development cycle. 
 Here you need to make sure you have employed all the team collaboration tools including:
 
-code repository,
-version control,
-bug reporting tool and
-project management/task tracking for the team (eg. redmine),
-testing strategy,
-documentation repository.
-Explain what the phase plan is, what the tasks are, and the resulting product (coded/working) for this iteration phase.
+ - code repository,  [2 points]                
+ - version control,  [2 points]                       
+ - bug reporting tool and   [2 points]                
+ - project management/task tracking for the team (eg. redmine), [2 points]              
+ - testing strategy,  [2 points]
+ - documentation repository. [2 points]
+
+Explain what the phase plan is, what the tasks are, and the resulting product (coded/working) for this iteration phase. [5 points]
 
 Much of this phase is done using UML for all architectural designs from use cases, and any object-oriented 
 programming language (Java preferably) to create code implementations. DUE November 9, 11:59 pm. 
