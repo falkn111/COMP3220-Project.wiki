@@ -26,7 +26,6 @@ For our next phase plan, we will implement a means to better the user interface 
 Much of this phase is done using UML for all architectural designs from use cases, and any object-oriented programming language (Java preferably) to 
 create code implementations. DUE November 9, 11:59 pm. One submission per group. This is timeboxed, missing all phase plan objectives would have to be explained.
 
-![](https://ibb.co/NN6Wk07)
 
 Grading Scheme:  [2 points for each item shown and explained from the above list - total 12 points] and, the phase plan 5pts, and the resulting product of this iteration [3pts] = total 20 pts  
 For most of the items above you can provide in your report a URL link to the hosting location, e.g. link to your git, docs, etc. Include a 1 page 
